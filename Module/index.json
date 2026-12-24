@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "modules": [
     {
       "id": "heikediguo",
@@ -24,12 +24,12 @@
     {
       "id": "seedhub",
       "name": "SeedHub",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "api": 2,
-      "description": "SeedHub（seedog.cc 主域名 / sidhub.cc / seeduck.cc / hubdog.cc）· api=2 常驻 WebView 会话层过 Cloudflare · 首页推荐（海报 data-src/src 回退）+ 搜索分页 + 三跳磁力解析 · 需要 App 1.4.4+",
-      "minAppVersion": "1.4.0",
-      "file": "seedhub-1.2.0.zip",
-      "sha256": "3e818d9f5706dcd2dba8e9bd092cffc4eb1f97629714d0e09901c884f45dcf84"
+      "description": "SeedHub（seedog.cc 主域名 / sidhub.cc / seeduck.cc / hubdog.cc）· api=2 常驻 WebView 会话层过 Cloudflare · 首页推荐（海报 data-src/src 回退）+ 搜索 + 详情磁力解析（.seeds li 真实结构）· 需要 App 1.4.8+",
+      "minAppVersion": "1.4.8",
+      "file": "seedhub-1.2.1.zip",
+      "sha256": "1c00c7976e2fc0e7b7d8f7cc9e89446acb8372f3f06075f9d8e28361d94a69e7"
     }
   ]
 }
