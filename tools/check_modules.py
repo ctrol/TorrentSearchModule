@@ -213,7 +213,23 @@ def main():
                     check(f"{name}: sections[{i}] ({sec.get('title') or sec.get('titlePath')}) 解析出条目",
                           ok, err or (f"{len(items)} 条" if items else ""))
             except Exception as e:
-                check(f"{name}: 首页可访问 {home_url}", False, str(e))
+                # Cloudflare 挑战（403 + challenge 页面）视为「需要登录」，跳过内容级校验
+                body = ""
+                if isinstance(e, urllib.error.HTTPError):
+                    try:
+                        body = e.read().decode("utf-8", errors="replace")
+                    except Exception:
+                        body = ""
+                if getattr(e, "code", None) == 403 and (
+                    "just a moment" in body.lower()
+                    or "请稍候" in body
+                    or "challenges.cloudflare.com" in body
+                    or "cdn-cgi" in body
+                ):
+                    check(f"{name}: 首页可访问 {home_url}", True,
+                          "WARN: Cloudflare 挑战，需站点登录后访问，跳过内容解析")
+                else:
+                    check(f"{name}: 首页可访问 {home_url}", False, str(e))
 
     print()
     if failures:
