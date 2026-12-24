@@ -24,12 +24,12 @@
     {
       "id": "seedhub",
       "name": "SeedHub",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "api": 2,
-      "description": "SeedHub（sidhub.cc 等 4 域名，发布站 哈巴狗.com）· api=2 站点登录过 Cloudflare · 首页推荐 + 搜索分页 + 三跳磁力解析 · 需要 App 1.4.0+",
+      "description": "SeedHub（seedog.cc 主域名 / sidhub.cc / seeduck.cc / hubdog.cc）· api=2 免账号（登录仅为过 Cloudflare）· 首页推荐 + 搜索分页 + 三跳磁力解析 · 需要 App 1.4.0+",
       "minAppVersion": "1.4.0",
-      "file": "seedhub-1.1.0.zip",
-      "sha256": "e6f1edd0a08caf6ad9317ccf43de6ce8d8aff9b24cddd65a365ce9e1aaf46a00"
+      "file": "seedhub-1.1.1.zip",
+      "sha256": "81dab805d8b2042a66b717ad1e96e35f696b55edc33ba7c0156f6281fe51957a"
     }
   ]
 }
