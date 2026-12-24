@@ -75,6 +75,24 @@ def validate_manifest(manifest, rule):
                 tpl = sec.get(key)
                 if tpl and not tpl.lower().startswith("https://"):
                     errs.append(f"sections[{i}].{key} 必须为 https")
+    resolve = (rule.get("detail") or {}).get("magnetResolve")
+    if resolve is not None:
+        has_template = bool(str(resolve.get("urlTemplate") or "").strip())
+        has_field = bool(str(resolve.get("urlField") or "").strip())
+        if not (has_template or has_field):
+            errs.append("magnetResolve 需要 urlTemplate 或 urlField 之一")
+        pat = resolve.get("pattern")
+        if pat:
+            try:
+                re.compile(pat)
+            except re.error as e:
+                errs.append(f"magnetResolve.pattern 正则无效: {e}")
+        enc = str(resolve.get("encoding") or "base64").lower()
+        if enc not in ("base64", "plain"):
+            errs.append("magnetResolve.encoding 仅支持 base64 或 plain")
+        max_items = resolve.get("maxItems")
+        if max_items is not None and not (1 <= int(max_items) <= 50):
+            errs.append("magnetResolve.maxItems 需在 1...50 之间")
     return errs
 
 
