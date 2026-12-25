@@ -31,7 +31,7 @@ tools/check_modules.py       # 推送/发布前检查：模拟 App 导入校验 
 |---|---|---|---|---|
 | heikediguo | 黑客帝国 | 1.0.4 | 2 | PoW 握手 + 站点登录 + 5 域名镜像 + 首页推荐（海报 384 路径） |
 | cilixiong | 磁力熊 | 1.1.1 | 1 | 搜索 + 首页推荐（封面/榜单，排行榜海报经详情页抓取，需 App 1.3.0+） |
-| seedhub | SeedHub | 1.2.2 | 2 | 常驻 WebView 会话层过 Cloudflare + 首页推荐 + 搜索（/movies/数字 精确匹配，过滤分类导航）+ 详情磁力解析，需 App 1.4.9+ |
+| seedhub | SeedHub | 1.2.3 | 2 | 常驻 WebView 会话层过 Cloudflare + 首页推荐 + 搜索精确匹配 + 详情 seed_id 磁力条目筛选与后台渐进解析，需 App 1.5.0+ |
 
 ## 版本对照提示
 
