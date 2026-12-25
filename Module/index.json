@@ -24,12 +24,12 @@
     {
       "id": "seedhub",
       "name": "SeedHub",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "api": 2,
-      "description": "SeedHub（seedog.cc 主域名 / sidhub.cc / seeduck.cc / hubdog.cc）· api=2 常驻 WebView 会话层过 Cloudflare · 首页推荐（海报 data-src/src 回退）+ 搜索 + 详情磁力解析（.seeds li 真实结构）· 需要 App 1.4.8+",
-      "minAppVersion": "1.4.8",
-      "file": "seedhub-1.2.1.zip",
-      "sha256": "1c00c7976e2fc0e7b7d8f7cc9e89446acb8372f3f06075f9d8e28361d94a69e7"
+      "description": "SeedHub（seedog.cc 主域名 / sidhub.cc / seeduck.cc / hubdog.cc）· api=2 常驻 WebView 会话层过 Cloudflare · 首页推荐（海报 data-src/src 回退）+ 搜索（/movies/数字 精确匹配，过滤分类导航）+ 详情磁力解析 · 需要 App 1.4.9+",
+      "minAppVersion": "1.4.9",
+      "file": "seedhub-1.2.2.zip",
+      "sha256": "9ec9568d779f2e4e24d8db21ad6e91fe8e3fc1e5e7c187b58143bb6b264c1a0f"
     }
   ]
 }
